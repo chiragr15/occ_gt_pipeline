@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+output
+outputs
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.mp4
+.vscode
+.git

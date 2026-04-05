@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+pillow
+pyquaternion
+nuscenes-devkit
+torch
+tqdm

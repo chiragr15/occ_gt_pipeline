@@ -1,0 +1,32 @@
+# env files
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+
+# datasets
+data/**/*
+!data/.gitkeep
+!data/README.md
+!data/nuscenes/.gitkeep
+
+
+# runtime outputs
+output/**/*
+!output/.gitkeep
+output_docker/
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.log
+
+# editor/OS files
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
